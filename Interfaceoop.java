@@ -90,7 +90,7 @@ class Car extends Vehicle {
     @Override
     public String toString() {
         return "Car brand is " + getBrand()
-            + " and fuel efficiency is :"  + calculateFuelEfficiency () + " km/1 ";
+            + "  and fuel efficiency is :"  + calculateFuelEfficiency () + " km/1 ";
     }
 
     // Implementing the Drivable interface method
